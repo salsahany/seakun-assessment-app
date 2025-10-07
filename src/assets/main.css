@@ -1,0 +1,227 @@
+/* General Styling */
+:root {
+  --primary-color: #4A90E2;
+  --border-color: #E0E0E0;
+  --text-color: #333;
+  --bg-color: #F4F7FA;
+  --card-bg: #FFFFFF;
+  --box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+#app {
+  display: flex;
+}
+
+/* Layout */
+.sidebar {
+  width: 200px;
+  background-color: var(--card-bg);
+  border-right: 1px solid var(--border-color);
+  height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.sidebar .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 20px;
+}
+
+.sidebar .nav-item {
+  padding: 10px 0;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 30px;
+  overflow-y: auto;
+  height: calc(100vh - 60px);
+}
+
+.header {
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Controls (Filter & Sort) */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: var(--box-shadow);
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+}
+
+.controls input, .controls select, .controls button {
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 1em;
+}
+
+.controls button {
+  background-color: var(--primary-color);
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+/* Order Item Styling (untuk Daftar di Halaman Utama) */
+.order-item {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.order-item:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9em;
+  color: #666;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+}
+
+.item-body {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+}
+
+.user-info p {
+  margin: 4px 0;
+}
+.user-info .name {
+  font-weight: bold;
+}
+
+.package-info {
+  text-align: left;
+  padding-left: 20px;
+}
+
+.price {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: var(--primary-color);
+  text-align: right;
+}
+
+/* Modal Styling */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  width: 700px;
+  max-width: 90%;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.modal-footer {
+  text-align: right;
+  margin-top: 20px;
+}
+.modal-footer button {
+    padding: 10px 20px;
+}
+
+.detail-section {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  margin-top: 20px;
+  padding: 20px;
+}
+.detail-section p {
+    margin: 10px 0;
+}
+.detail-section p strong {
+    display: inline-block;
+    width: 130px;
+}
+
+/* menata layout di modal */
+.item-body-columns {
+  display: grid;
+  grid-template-columns: 1.5fr 2fr 1fr; /* Kolom 1 dan 2 lebih besar dari kolom 3 */
+  align-items: start; /* Konten rata atas */
+}
+
+/* Styling untuk kolom Info Akun */
+.item-body-columns .user-info {
+  border-right: 2px solid var(--border-color); /* Garis pemisah */
+  padding-right: 20px; /* Jarak teks dari garis */
+}
+
+.item-body-columns .user-info p {
+  margin: 6px 0;
+  font-weight: normal; /* Pastikan teks tidak tebal */
+
+}
+
+.item-body-columns .user-info .section-title {
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+/* Styling untuk kolom Info Paket */
+.item-body-columns .package-info-modal {
+  padding-left: 20px; /* Jarak dari garis pemisah */
+}
+
+.item-body-columns .package-info-modal p {
+  margin: 6px 0;
+}
+
+.item-body-columns .package-info-modal p strong {
+  display: inline-block;
+  width: 80px; /* Atur lebar label (Provider, Paket, Exp) */
+}

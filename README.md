@@ -11,7 +11,7 @@ Untuk menjalankan proyek ini, ikuti langkah-langkah berikut:
 
 1.  **Clone repositori ini**
     ```bash
-    git clone [https://github.com/NAMA_USER_ANDA/nama-repositori-anda.git](https://github.com/NAMA_USER_ANDA/nama-repositori-anda.git)
+    git clone [https://github.com/salsahany/seakun-assessment-app.git)
     ```
 
 2.  **Masuk ke direktori proyek**
